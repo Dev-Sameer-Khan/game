@@ -10,14 +10,14 @@
         flex-direction: column;
         align-items: center;
         font-family: system-ui, Segoe UI, Roboto, Arial;
-        background: #111827;
+         background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
         color: #e6eef8;
         height: 100vh;
         margin: 0;
         overflow: hidden;
       }
       header {
-        margin: 18px 0;
+        margin: 18px 0 0 0;
         text-align: center;
       }
       h1 {
@@ -46,8 +46,9 @@
         cursor: pointer;
       }
       #startBtn {
-        background: #06b6d4;
-        color: #042028;
+        background: linear-gradient(45deg, #00c9ff, #92fe9d);
+            color: white;
+        color: #fff;
       }
       #restartBtn {
         background: #f97316;
@@ -57,6 +58,7 @@
       #info {
         font-size: 13px;
         opacity: 0.9;
+        padding: 0 10px;
       }
       canvas {
         background: #e6eef8;
@@ -110,7 +112,7 @@
 
     <script>
       (() => {
-        const canvas = document.getElementById("game");
+        const canvas = document.getElementById("game"); 
         const ctx = canvas.getContext("2d", { alpha: false });
 
         const startBtn = document.getElementById("startBtn");
